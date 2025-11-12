@@ -26,5 +26,28 @@ public class Main {
                 System.out.println(e);
             }
         }
+
+        DepartementHashSet gestion = new DepartementHashSet();
+
+        Departement d1 = new Departement(1, "Informatique", 25);
+        Departement d2 = new Departement(2, "Comptabilité", 10);
+        Departement d3 = new Departement(3, "Informatique", 15);
+
+        gestion.ajouterDepartement(d1);
+        gestion.ajouterDepartement(d2);
+        gestion.ajouterDepartement(d3);
+
+        System.out.println(" Liste des départements :");
+        gestion.afficherDepartements();
+
+        System.out.println("Recherche 'Informatique' : " + gestion.rechercherDepartement("Informatique"));
+
+        System.out.println(" Tri par ID :");
+        gestion.trierDepartementsParId();
+
+        System.out.println("Tri par Nom et Nombre d'employés :");
+        gestion.trierDepartementsParNomEtNombreEmployes();
     }
+
+
 }
