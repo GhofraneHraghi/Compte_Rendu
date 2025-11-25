@@ -47,6 +47,20 @@ public class Main {
 
         System.out.println("Tri par Nom et Nombre d'employés :");
         gestion.trierDepartementsParNomEtNombreEmployes();
+
+        // Gestion des affectations
+        AffectationHashMap gestion2 = new AffectationHashMap();
+
+        // Affectations correctes
+        gestion2.ajouterEmployeDepartement(e1, d1);
+        gestion2.ajouterEmployeDepartement(e2, d2);
+        gestion2.ajouterEmployeDepartement(e3, d3);
+
+        // Affichage
+        gestion2.afficherEmployesEtDepartements();
+
+        // Test : essayer d’affecter deux fois le même employé
+        gestion2.ajouterEmployeDepartement(e1, d3);
     }
 
 
